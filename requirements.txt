@@ -1,0 +1,6 @@
+snowflake-connector-python[pandas]<5
+snowflake-sqlalchemy==1.11.1
+python-dotenv
+jupyter
+jupysql
+sqlalchemy<2

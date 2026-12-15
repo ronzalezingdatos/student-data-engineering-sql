@@ -14,3 +14,4 @@ jupysql-config.sql
 
 # Sistema
 .DS_Store
+snowflake.txt
